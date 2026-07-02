@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  飞书文档标注数据库模板
+  每启动一次标注任务，复制本文件并重命名为：
+  annotation-db-{被采访者}-{维度}-{YYYY-MM-DD}.xml
+
+  每创建一条评论，向 <annotations> 节点追加一条 <annotation>
+-->
+
+<annotation_batch>
+  <!-- 批次信息 -->
+  <meta>
+    <batch_password>待生成（8位随机字母数字）</batch_password>
+    <batch_name>待填写</batch_name>
+    <interviewee>待填写</interviewee>
+    <dimension>待填写</dimension>
+    <document_token>待填写（从 doc_token 参数获取）</document_token>
+    <coding_standard>待填写（编码标准文件路径）</coding_standard>
+    <created_at>待填写</created_at>
+    <status>进行中</status>
+  </meta>
+
+  <!-- 标注记录 -->
+  <annotations>
+
+    <!-- 单条标注示例（取消注释并修改） -->
+    <!--
+    <annotation id="1">
+      <batch_password>本批密码</batch_password>
+      <speaker>说话人姓名</speaker>
+      <timestamp>HH:MM:SS</timestamp>
+      <index>
+        <block_id>doxcn开头的飞书文档块ID</block_id>
+        <start>0</start>
+        <end>35</end>
+      </index>
+      <original_text>选中的原文（不超过50字）</original_text>
+      <tags>
+        <tag>
+          <label>标签代码（如 IR3）</label>
+          <reason>标注理由（不超过200字）</reason>
+        </tag>
+      </tags>
+      <comment_id>飞书评论ID</comment_id>
+    </annotation>
+    -->
+
+  </annotations>
+</annotation_batch>
